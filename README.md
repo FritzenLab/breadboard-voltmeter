@@ -45,9 +45,6 @@ Or CH32V003J4M6: [https://github.com/rotura/CH32V003-SSD1306-OLED-Library](https
 
 Programming it and using a display: [https://github.com/wagiminator/CH32V003-GameConsole](https://github.com/wagiminator/CH32V003-GameConsole "smartCard-inline") (this project powers it with s CR2032).
 
-Details: This is the only section that will not show up on the final [readme.md](http://readme.md/ "‌") file. You can put the “garbage” (unstructured) stuff here.
-
-Inspirations:
 
 ---
 
